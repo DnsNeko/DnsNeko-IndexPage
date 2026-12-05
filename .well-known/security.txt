@@ -1,4 +1,6 @@
 Contact: mailto:support@dnsneko.com
-Expires: 2027-11-25T23:59:59Z
+Contact: mailto:abuse@dnsneko.com
+Contact: mailto:security@dnsneko.com
 Preferred-Languages: zh, en
+Expires: 2027-12-05T23:59:59Z
 Policy: https://www.dnsneko.com/abuse-report
